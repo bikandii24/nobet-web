@@ -1,0 +1,12 @@
+body{margin:0;background:#EFEBE3;color:#111110;font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;line-height:1.55}
+main{max-width:640px;margin:0 auto;padding:48px 20px 80px}
+.bar{height:14px;background:repeating-linear-gradient(-45deg,#111110 0 10px,#FF4B14 10px 20px);margin-bottom:40px}
+.mark{font-family:"SF Pro Display",-apple-system,sans-serif;font-weight:900;font-stretch:condensed;font-size:22px;letter-spacing:-.02em;text-decoration:none;color:#111110}
+.mark s{text-decoration-color:#FF4B14;text-decoration-thickness:4px}
+h1{font-size:54px;line-height:.92;letter-spacing:-.03em;text-transform:uppercase;font-weight:900;margin:28px 0 10px}
+h2{font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin:36px 0 8px;border-top:3px solid #111110;padding-top:12px}
+.date{font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.1em;color:#6b6760}
+p,li{color:#2a2926}
+a{color:#111110}
+.lang{float:right;font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.1em}
+.cta{display:inline-block;background:#FF4B14;color:#111110;font-weight:900;text-transform:uppercase;padding:14px 18px;text-decoration:none;margin-top:12px}
